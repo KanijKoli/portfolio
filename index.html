@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="meta.title">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanij Fatema — UI/UX & Product Designer</title>
+  <meta name="claude:search" content="A work-focused portfolio website for a UI/UX and product designer, switchable between English and German. Visitors scroll through a large animated headline, then five live projects shown as big case cards that stack on top of each other while scrolling, each with role, platforms, tags and a link to the live product. Further sections show concept work, process, a clickable career track where picking a job opens its responsibilities, a compact about section with numbers, tools, languages and an education path that draws itself in, and a contact section, all on one page. Dark charcoal background with white type and an amber accent by default, with a toggle to a light white theme.">
+  <meta name="description" content="Kanij Fatema is a UI/UX and product designer based in Germany. 4+ years designing healthcare, fintech, sports and SaaS products for web, iOS and Android.">
+  <meta property="og:title" content="Kanij Fatema — UI/UX & Product Designer">
+  <meta property="og:description" content="Interfaces that hold up under real use. Based in Germany, open to work.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1F1E1D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F1E1D'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23E8590C'%3Ek%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Load first so the saved theme and language apply without a flash -->
+  <script src="js/theme.js"></script>
+
+  <script src="js/i18n.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Custom cursor (hidden on touch devices) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" data-magnetic>Kanij<em>Fatema</em></a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#work" data-i18n="nav.work">Work</a></li>
+        <li><a href="#process" data-i18n="nav.process">Process</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+      </ul>
+    </nav>
+    <div class="nav__right">
+      <span class="nav__clock" data-i18n-attr="aria-label:nav.clock" aria-label="Local time in Germany"><span class="dot"></span><span id="clock">--:--</span> CET</span>
+      <div class="lang" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true" class="is-active">EN</button>
+        <button type="button" data-lang="de" lang="de" aria-pressed="false">DE</button>
+      </div>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light mode">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="#contact" class="btn btn--small nav__cta" data-magnetic data-i18n="nav.cta">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__status reveal"><span class="dot dot--live"></span> <span data-i18n="hero.status">Based in Germany · Open to work</span></p>
+      <h1 class="hero__title split" data-i18n-attr="aria-label:hero.aria" aria-label="Product design, built to ship.">
+        <span class="line" aria-hidden="true"><span class="word" data-i18n="hero.l1">Product design,</span></span>
+        <span class="line" aria-hidden="true"><span class="word" data-i18n="hero.l2">built to <span class="swap" aria-hidden="true"><span>ship.</span><span>scale.</span><span>last.</span></span></span></span>
+      </h1>
+      <div class="hero__foot">
+        <div class="hero__intro reveal">
+          <p data-i18n="hero.intro">UI/UX & Product Designer | User-Centered Design | Figma | Design Systems</p>
+        </div>
+        <div class="hero__ctas reveal">
+          <a href="#work" class="btn" data-magnetic data-cursor="Scroll" data-i18n-attr="data-cursor:cur.scroll" data-i18n="hero.cta1">See the work <span aria-hidden="true">↓</span></a>
+          <a href="Kanij Fatema - Resume.pdf" class="btn btn--ghost" data-magnetic data-cursor="PDF" data-i18n-attr="data-cursor:cur.pdf" data-i18n="hero.cta2" download>Download CV</a>
+        </div>
+      </div>
+      <!-- Portrait: cut-out standing in front of an orange circle, with floating labels -->
+      <figure class="hero__photo">
+        <span class="hero__orbit" aria-hidden="true"><i></i></span>
+        <img src="img/mine/Kanij.png" alt="Kanij Fatema" onerror="this.closest('figure').classList.add('is-empty'); this.remove();">
+        <span class="hero__photo-fallback" aria-hidden="true">kf</span>
+        <span class="hero__hi" data-i18n="hero.hi">Hi, I'm <em>Kanij</em></span>
+        <span class="hero__tag hero__tag--role" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>UI/UX Designer</span>
+        <span class="hero__tag hero__tag--tool" aria-hidden="true"><svg viewBox="0 0 38 57"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>Figma lover</span>
+      </figure>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="mq.research">UX Research</span><i>✦</i><span data-i18n="mq.product">Product Design</span><i>✦</i><span data-i18n="mq.systems">Design Systems</span><i>✦</i><span data-i18n="mq.proto">Prototyping</span><i>✦</i><span data-i18n="mq.dash">Dashboards</span><i>✦</i><span data-i18n="mq.mobile">Mobile Apps</span><i>✦</i><span data-i18n="mq.testing">Usability Testing</span><i>✦</i>
+        <span data-i18n="mq.research">UX Research</span><i>✦</i><span data-i18n="mq.product">Product Design</span><i>✦</i><span data-i18n="mq.systems">Design Systems</span><i>✦</i><span data-i18n="mq.proto">Prototyping</span><i>✦</i><span data-i18n="mq.dash">Dashboards</span><i>✦</i><span data-i18n="mq.mobile">Mobile Apps</span><i>✦</i><span data-i18n="mq.testing">Usability Testing</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- WORK: big case cards that stack while scrolling -->
+    <section class="section work" id="work">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title reveal" data-i18n="work.title">Built for <em>real people</em></h2>
+        </div>
+      </div>
+
+      <!--
+        SCREENSHOTS: save one image per project in img/work/ with these names
+        (about 1600×1000 px, JPG):
+          empathika.jpg · worldgames.jpg · sbuk.jpg · glowconnect.jpg · velacrew.jpg
+        It appears automatically. Until then, a coloured cover is shown.
+        Texts are translated in js/i18n.js (keys p1–p5, p1d–p5d, p1tags–p5tags).
+      -->
+      <ol class="cases" data-stack>
+        <li class="case" style="--i:0; --c:#1F6F5C">
+          <div class="case__info">
+            <div class="case__top"><span class="case__num">01</span><span data-i18n="cs.now">2024 — Now</span></div>
+            <h3 class="case__name">Empathika</h3>
+            <p class="case__type" data-i18n="p1">Healthcare ERP</p>
+            <p class="case__desc" data-i18n="p1d">Streamlines care home operations with an integrated platform for care planning, staff management, medication, and compliance, helping improve efficiency and resident care.</p>
+            <dl class="case__meta">
+              <div><dt data-i18n="cs.role">Role</dt><dd data-i18n="cs.roleV">UI/UX Designer</dd></div>
+              <div><dt data-i18n="cs.plat">Platforms</dt><dd data-i18n="plat.all">Web · iOS · Android</dd></div>
+            </dl>
+            <ul class="case__tags" data-i18n="p1tags"><li>Healthcare</li><li>ERP</li><li>Dashboards</li><li>Mobile app</li></ul>
+            <a class="case__link" href="https://empathika.com/" target="_blank" rel="noopener" data-magnetic data-i18n="cs.visit">Visit live site <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="case__media" href="https://empathika.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Visit" data-i18n-attr="data-cursor:cur.visit">
+            <span class="case__bar"><i></i><i></i><i></i><span>empathika.com</span></span>
+            <span class="case__cover">Empathika</span>
+            <img src="img/experience/Empathika.png" alt="" loading="lazy" onerror="this.remove()">
+          </a>
+        </li>
+
+        <li class="case" style="--i:1; --c:#3B3449">
+          <div class="case__info">
+            <div class="case__top"><span class="case__num">02</span><span>2025</span></div>
+            <h3 class="case__name">VelaCrew</h3>
+            <p class="case__type" data-i18n="p5">AI Agent Platform</p>
+            <p class="case__desc" data-i18n="p5d">Connects AI agents and human expertise to automate business operations, simplify workflows, and improve productivity across different business functions.</p>
+            <dl class="case__meta">
+              <div><dt data-i18n="cs.role">Role</dt><dd data-i18n="cs.roleV">UI/UX Designer</dd></div>
+              <div><dt data-i18n="cs.plat">Platforms</dt><dd data-i18n="plat.web">Web</dd></div>
+            </dl>
+            <ul class="case__tags" data-i18n="p5tags"><li>SaaS</li><li>Operations</li><li>Dashboard</li></ul>
+            <a class="case__link" href="https://velaops.ai/" target="_blank" rel="noopener" data-magnetic data-i18n="cs.visit">Visit live site <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="case__media" href="https://velaops.ai/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Visit" data-i18n-attr="data-cursor:cur.visit">
+            <span class="case__bar"><i></i><i></i><i></i><span>velaops.ai</span></span>
+            <span class="case__cover">VelaCrew</span>
+            <img src="img/experience/VelaCrew.png" alt="" loading="lazy" onerror="this.remove()">
+          </a>
+        </li>
+
+        <li class="case" style="--i:2; --c:#0068DF">
+          <div class="case__info">
+            <div class="case__top"><span class="case__num">03</span><span>2025</span></div>
+            <h3 class="case__name">Sonali Bank UK</h3>
+            <p class="case__type" data-i18n="p3">Banking &amp; remittance website</p>
+            <p class="case__desc" data-i18n="p3d">Provides a digital banking experience focused on international financial services, trade finance, payment solutions, and business banking support.</p>
+            <dl class="case__meta">
+              <div><dt data-i18n="cs.role">Role</dt><dd data-i18n="cs.roleV">UI/UX Designer</dd></div>
+              <div><dt data-i18n="cs.plat">Platforms</dt><dd data-i18n="plat.web">Web</dd></div>
+            </dl>
+            <ul class="case__tags" data-i18n="p3tags"><li>Banking</li><li>Regulated</li><li>Website</li></ul>
+            <a class="case__link" href="https://www.sbuk.com/" target="_blank" rel="noopener" data-magnetic data-i18n="cs.visit">Visit live site <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="case__media" href="https://www.sbuk.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Visit" data-i18n-attr="data-cursor:cur.visit">
+            <span class="case__bar"><i></i><i></i><i></i><span>sbuk.com</span></span>
+            <span class="case__cover">Sonali Bank UK</span>
+            <img src="img/experience/SBUK.png" alt="" loading="lazy" onerror="this.remove()">
+          </a>
+        </li>
+
+        <li class="case" style="--i:3; --c:#CF3F06">
+          <div class="case__info">
+            <div class="case__top"><span class="case__num">04</span><span>2025</span></div>
+            <h3 class="case__name">The World Games 2025</h3>
+            <p class="case__type" data-i18n="p2">Live results platform</p>
+            <p class="case__desc" data-i18n="p2d">Delivers live sports coverage, event highlights, and on-demand videos, featuring international competitions and athlete performances for sports fans worldwide.</p>
+            <dl class="case__meta">
+              <div><dt data-i18n="cs.role">Role</dt><dd data-i18n="cs.roleV">UI/UX Designer</dd></div>
+              <div><dt data-i18n="cs.plat">Platforms</dt><dd data-i18n="plat.web">Web · iOS · Android</dd></div>
+            </dl>
+            <ul class="case__tags" data-i18n="p2tags"><li>Sport</li><li>Live data</li><li>Responsive web</li></ul>
+            <a class="case__link" href="https://live.theworldgames.org/" target="_blank" rel="noopener" data-magnetic data-i18n="cs.visit">Visit live site <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="case__media" href="https://live.theworldgames.org/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Visit" data-i18n-attr="data-cursor:cur.visit">
+            <span class="case__bar"><i></i><i></i><i></i><span>live.theworldgames.org</span></span>
+            <span class="case__cover">The World Games</span>
+            <img src="img/experience/TWG.png" alt="" loading="lazy" onerror="this.remove()">
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- MORE WORK (Behance explorations) -->
+    <section class="section playground" id="playground">
+      <div class="section__head">
+        <h2 class="section__title reveal" data-i18n="play.title">Concept <em>work</em></h2>
+      </div>
+      <div class="cards">
+        <a class="card reveal" href="https://www.behance.net/gallery/160964293/Fitness-App" target="_blank" rel="noopener" data-tilt data-cursor="Behance" style="--c:#7B4FC4">
+          <img class="card__img" src="img/work/Fitness.png" alt="" loading="lazy" style="object-position: 78% 50%" onerror="this.remove()">
+          <span class="card__tag" data-i18n="c1.tag">Mobile · Case study</span><h3 data-i18n="c1.t">Fitness App</h3><p data-i18n="c1.p">Workout tracking with personalised programs.</p>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/gallery/159890475/Analytic-profile" target="_blank" rel="noopener" data-tilt data-cursor="Behance" style="--c:#3F52A3">
+          <img class="card__img" src="img/work/Analytic.png" alt="" loading="lazy" onerror="this.remove()">
+          <span class="card__tag" data-i18n="c2.tag">Web · Data</span><h3 data-i18n="c2.t">Analytics Profile</h3><p data-i18n="c2.p">Consumer insights on a single page.</p>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/gallery/142437271/Library-Dashboard" target="_blank" rel="noopener" data-tilt data-cursor="Behance" style="--c:#5B45C9">
+          <img class="card__img" src="img/work/Library.png" alt="" loading="lazy" onerror="this.remove()">
+          <span class="card__tag" data-i18n="c3.tag">Dashboard</span><h3 data-i18n="c3.t">Library Dashboard</h3><p data-i18n="c3.p">Managing loans, members and stock.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process">
+      <div class="section__head">
+        <h2 class="section__title reveal" data-i18n="process.title">Think first, <em>then design</em></h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal" data-tilt>
+          <span class="step__num">01</span>
+          <svg class="step__doodle" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="10" cy="10" r="6.5"/><path pathLength="1" d="M15 15l6 6"/><path pathLength="1" d="M7.5 9a3 3 0 0 1 2.5-2"/></svg>
+          <h3 data-i18n="s1.t">Understand</h3>
+          <p data-i18n="s1.p">Stakeholder sessions, user interviews and a look at the data. I write down the problem before I draw anything.</p>
+        </li>
+        <li class="step reveal" data-tilt>
+          <span class="step__num">02</span>
+          <svg class="step__doodle" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="2.5" y="3" width="19" height="18" rx="2"/><path pathLength="1" d="M2.5 9h19M9 9v12M12 13.5h6M12 17h4"/></svg>
+          <h3 data-i18n="s2.t">Structure</h3>
+          <p data-i18n="s2.p">Information architecture, user journeys and low-fi wireframes to agree on the flow while change is still cheap.</p>
+        </li>
+        <li class="step reveal" data-tilt>
+          <span class="step__num">03</span>
+          <svg class="step__doodle" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 19C6 6 18 6 21 19"/><path pathLength="1" d="M3 19l5-9M21 19l-5-9"/><rect pathLength="1" x="1.5" y="17.5" width="3" height="3"/><rect pathLength="1" x="19.5" y="17.5" width="3" height="3"/><circle pathLength="1" cx="8" cy="10" r="1.3"/><circle pathLength="1" cx="16" cy="10" r="1.3"/></svg>
+          <h3 data-i18n="s3.t">Design</h3>
+          <p data-i18n="s3.p">High-fidelity UI built on a component system, with light/dark modes and accessibility checked from the start.</p>
+        </li>
+        <li class="step reveal" data-tilt>
+          <span class="step__num">04</span>
+          <svg class="step__doodle" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="9.5"/><path pathLength="1" d="M7.5 12.5l3 3 6-7"/></svg>
+          <h3 data-i18n="s4.t">Test &amp; hand over</h3>
+          <p data-i18n="s4.p">Usability tests with real users, then documented specs and prototypes so developers can build it right.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- EXPERIENCE: a track of stops; pick one to open its details -->
+    <section class="section experience" id="experience">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title reveal" data-i18n="exp.title">My story <em>so far</em></h2>
+        </div>
+      </div>
+
+      <!-- A pile of job cards on binder rings: the front card flips up over the top to show the next one -->
+      <div class="deck reveal" data-flip>
+        <div class="deck__side">
+          <p class="deck__count" aria-hidden="true"><b data-flip-no>01</b> / 05</p>
+          <ol class="deck__nav" role="tablist" data-i18n-attr="aria-label:exp.tabs" aria-label="Jobs">
+            <li><button type="button" role="tab" id="xp-t1" aria-controls="xp-p1" aria-selected="true">TulipTech<small data-i18n="exp.now">Now</small></button></li>
+            <li><button type="button" role="tab" id="xp-t2" aria-controls="xp-p2" aria-selected="false" tabindex="-1">iBOS<small>2024</small></button></li>
+            <li><button type="button" role="tab" id="xp-t3" aria-controls="xp-p3" aria-selected="false" tabindex="-1">REPLIQ<small>2024</small></button></li>
+            <li><button type="button" role="tab" id="xp-t4" aria-controls="xp-p4" aria-selected="false" tabindex="-1">Zaimah<small>2022</small></button></li>
+            <li><button type="button" role="tab" id="xp-t5" aria-controls="xp-p5" aria-selected="false" tabindex="-1">Divine IT<small>2021</small></button></li>
+          </ol>
+          <div class="deck__btns">
+            <button class="deck__btn" type="button" data-flip-prev data-i18n-attr="aria-label:exp.prev" aria-label="Previous job">↑</button>
+            <button class="deck__btn" type="button" data-flip-next data-i18n-attr="aria-label:exp.next" aria-label="Next job">↓</button>
+          </div>
+        </div>
+
+        <div class="flip">
+          <span class="flip__ring" aria-hidden="true"></span><span class="flip__ring flip__ring--r" aria-hidden="true"></span>
+          <article class="fcard is-top" role="tabpanel" id="xp-p1" aria-labelledby="xp-t1">
+            <div class="fcard__top"><span data-i18n="x1.when">2024 — Now</span><b data-i18n="exp.now">Now</b></div>
+            <h3>TulipTech</h3><p class="fcard__role">UI/UX Designer</p>
+            <ul data-i18n="x1.list">
+              <li>Lead end-to-end UX/UI design for a multi-platform product ecosystem like mobile app, website, responsive web interfaces covering user flows, information architecture, wireframes, high-fidelity prototypes and developer-ready specifications.</li>
+              <li>Build and maintain a scalable Figma design system like reusable components, variables, typography and spacing guidelines that ensures brand consistency across app, web and marketing and accelerates design-to-development handoff.</li>
+              <li>Develop interactive prototypes with micro-interactions, transitions and interface states like hover, loading, empty, error to validate concepts with clients and stakeholders before engineering investment.</li>
+              <li>Collaborate daily with developers, product stakeholders and clients in agile sprints like stand-ups, sprint planning, design reviews to refine features, resolve usability pain points and balance user needs with technical feasibility, reducing development cycles by 15%.</li>
+              <li>Designed and launched a conversion-focused landing page with user-centered storytelling, clear visual hierarchy and strong calls to action, increasing product inquiries by 10% during the launch phase.</li>
+              <li>Experiment with AI-powered tools like Claude and Figma Make to prototype ideas quickly and explore interaction concepts, then refine details, states and micro-interactions by hand to maintain a high bar for craft and quality.</li>
+            </ul>
+          </article>
+          <article class="fcard" role="tabpanel" id="xp-p2" aria-labelledby="xp-t2" style="--p:1">
+            <div class="fcard__top"><span data-i18n="x2.when">Aug 2024</span></div>
+            <h3>iBOS Limited</h3><p class="fcard__role">UI/UX Designer</p>
+            <ul data-i18n="x2.list"><li>Designed an accessibility-focused app following WCAG principles like high color contrast, readable typography, clear visual hierarchy with light and dark modes, prototyped in Figma and FigJam.</li><li>Created high-fidelity interfaces with animations, micro-interactions and parallax effects for landing pages and mobile apps, enhancing visual engagement and communicating interaction behavior to developers.</li><li>Facilitated client design workshops to translate business goals into user flows and wireframes, and documented design decisions and specifications for a smooth developer handover.</li><li>Collaborated with cross-functional teams like developers, project managers, clients to translate business requirements into user-centered designs, using Figma prototypes, annotated screens and design specs to keep delivery aligned and reduce rework.</li></ul>
+          </article>
+          <article class="fcard" role="tabpanel" id="xp-p3" aria-labelledby="xp-t3" style="--p:2">
+            <div class="fcard__top"><span data-i18n="x3.when">Apr — Aug 2024</span></div>
+            <h3>REPLIQ</h3><p class="fcard__role">UI/UX Designer</p>
+            <ul data-i18n="x3.list"><li>Redesigned the online hiring platform, streamlining registration and onboarding flows with simpler forms, clearer navigation and improved visual hierarchy, which increased user engagement and boosted registrations by 30%.</li><li>Designed a B2B pharmacy web platform like order tracking, transactions, dashboards, data tables, filters, forms simplifying complex workflows into clear step-by-step interfaces that improved user satisfaction and processing speed.</li><li>Produced wireframes, user flows and high-fidelity prototypes for web applications and worked with developers to ensure accurate, responsive implementation.</li><li>Created marketing assets including social media banners, that improved engagement by 25% over five months.</li></ul>
+          </article>
+          <article class="fcard" role="tabpanel" id="xp-p4" aria-labelledby="xp-t4" style="--p:3">
+            <div class="fcard__top"><span data-i18n="x4.when">Jul — Dec 2022</span></div>
+            <h3>Zaimah Technologies</h3><p class="fcard__role">UI/UX Designer</p>
+            <ul data-i18n="x4.list"><li>Designed a pharmacy POS system covering billing, inventory management and reporting, translating requirements gathered from pharmacists into user flows, wireframes and high-fidelity interfaces.</li><li>Designed end-to-end workflows for sales, stock management and reporting, with clear navigation and searchable inventory, improving real-time inventory tracking and processing speed, contributing to 25% revenue growth.</li><li>Improved user satisfaction by 20% by designing clear, task-focused screens for high-frequency actions.</li></ul>
+          </article>
+          <article class="fcard is-far" role="tabpanel" id="xp-p5" aria-labelledby="xp-t5" style="--p:3">
+            <div class="fcard__top"><span data-i18n="x5.when">Oct 2021 — Apr 2022</span></div>
+            <h3>Divine IT Limited</h3><p class="fcard__role">Flutter Developer</p>
+            <ul data-i18n="x5.list"><li>Developed a cross-platform food delivery app using Flutter and REST APIs, implementing responsive UI from design specs across in iOS and Android for improving user satisfaction by 15%.</li><li>Optimized app flows and API integration for menu reducing order processing time by 20% and giving me a developer's view of feasibility, states and edge cases that now strengthens my design work.</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT: numbers, tools, languages, education -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title reveal" data-i18n="ab.t">Designer with an <em>engineer's mind</em></h2>
+        </div>
+      </div>
+
+      <dl class="stats stats--row">
+        <div class="stat reveal"><dt><span data-count="4">0</span>+</dt><dd data-i18n="stat.years">years designing products</dd></div>
+        <div class="stat reveal"><dt><span data-count="10">0</span>+</dt><dd data-i18n="stat.products">products designed web &amp; mobile</dd></div>
+        <div class="stat reveal"><dt><span data-count="5">0</span>+</dt><dd data-i18n="stat.industries">industries healthcare, banking, sport, energy, HR</dd></div>
+        <div class="stat reveal"><dt><span data-count="3">0</span></dt><dd data-i18n="stat.platforms">platforms web, iOS, Android</dd></div>
+      </dl>
+
+      <!-- Tools and languages: one slim row each -->
+      <div class="strips">
+        <div class="strip reveal">
+          <p class="strip__label" data-i18n="ab.tools">Tools</p>
+          <ul class="chips">
+            <li class="chip chip--design" style="--i:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5H8.5a3.5 3.5 0 0 0 0 7H12Z"/><path d="M12 1.5h3.5a3.5 3.5 0 0 1 0 7H12Z" opacity=".75"/><path d="M12 8.5H8.5a3.5 3.5 0 0 0 0 7H12Z" opacity=".55"/><path d="M19 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z" opacity=".85"/><path d="M12 15.5H8.5a3.5 3.5 0 1 0 3.5 3.5Z" opacity=".4"/></svg>Figma</li>
+            <li class="chip chip--design" style="--i:1"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-line"><path d="M14 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9Z"/><path d="M14 21v-5a2 2 0 0 1 2-2h5"/></svg>FigJam</li>
+            <li class="chip chip--design" style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="21" height="19" rx="4.5"/><text x="12" y="16.2" text-anchor="middle">Xd</text></svg>Adobe XD</li>
+            <li class="chip chip--design" style="--i:3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="21" height="19" rx="4.5"/><text x="12" y="16.2" text-anchor="middle">Ps</text></svg>Photoshop</li>
+            <li class="chip chip--design" style="--i:4"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="21" height="19" rx="4.5"/><text x="12" y="16.2" text-anchor="middle">Ai</text></svg>Illustrator</li>
+            <li class="chip chip--nocode" style="--i:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 1h14v7.33h-7Z M5 8.33h7l7 7.34H5Z M5 15.67h7V23Z"/></svg>Framer</li>
+            <li class="chip chip--nocode" style="--i:6"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-line"><path d="M2 6l4.5 12L12 8l5.5 10L22 6"/></svg>Webflow</li>
+            <li class="chip chip--code" style="--i:7"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-line"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 3.5l-4 17"/></svg>HTML &amp; CSS</li>
+            <li class="chip chip--code" style="--i:8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.3 1.5 3.5 12.3l3.3 3.3L21 1.5Z M14.3 11.2 8.5 17l5.8 5.8H21l-5.8-5.8 5.8-5.8Z"/></svg>Flutter</li>
+          </ul>
+        </div>
+        <div class="strip reveal">
+          <p class="strip__label" data-i18n="ab.lang">Languages</p>
+          <ul class="lng">
+            <li><span class="lng__say" lang="bn">হ্যালো</span><strong data-i18n="lg.bn">Bangla</strong><small data-i18n="lg.native">Native</small><span class="lng__lvl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+            <li><span class="lng__say" lang="en">Hello</span><strong data-i18n="lg.en">English</strong><small>IELTS 6.5</small><span class="lng__lvl" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li><span class="lng__say lng__say--de" lang="de">Hallo!</span><strong data-i18n="lg.de">German</strong><small data-i18n="lg.learning">A1</small><span class="lng__lvl" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ab-edu">
+        <div class="ab-edu__head">
+          <h2 class="ab-edu__title reveal" data-i18n="ab.edu.t">Education &amp; <em>courses</em></h2>
+        </div>
+        <!-- Study (orange) + courses, joined by a "+": hover the + and the two sides pull together -->
+        <div class="cd reveal">
+          <div class="cd__side cd__study">
+            <p class="cd__label" data-i18n="ed.study">Study</p>
+            <ul>
+              <li><small>2026 — Now · <span data-i18n="ed.master">Master</span></small><strong data-i18n="ed.msc">MSc, Computer Science for Digital Media</strong><span class="cd__where">Bauhaus-Universität Weimar </span></li>
+              <li><small>2017 — 2021 · <span data-i18n="ed.bachelor">Bachelor</span></small><strong data-i18n="ed.bsc">BSc, Computer Science &amp; Engineering</strong><span class="cd__where">Gono Bishwabidyalay <em>CGPA 3.73</em></span></li>
+            </ul>
+          </div>
+          <div class="cd__mid" aria-hidden="true"><span>+</span></div>
+          <div class="cd__side cd__courses">
+            <p class="cd__label" data-i18n="ed.courses">Courses</p>
+            <ul>
+              <li><strong>Google UX Design</strong><small>Coursera</small></li>
+              <li><strong>Figma UI UX Design Essentials</strong><small>Skillshare</small></li>
+              <li><strong>UX/UI Design Principles Compact</strong><small>Udemy</small></li>
+              <li><strong>User Experience Design Fundamentals</strong><small>Udemy</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <h2 class="contact__title split">
+        <span class="line"><span class="word" data-i18n="contact.l1">Have a product that</span></span>
+        <span class="line"><span class="word" data-i18n="contact.l2"><em>needs design?</em></span></span>
+      </h2>
+      <button class="email reveal" data-email="kanijfatemacse@gmail.com" data-magnetic data-cursor="Copy" data-i18n-attr="data-cursor:cur.copy">
+        <span class="email__text">kanijfatemacse@gmail.com</span>
+        <span class="email__done" aria-live="polite"></span>
+      </button>
+      <ul class="socials reveal">
+        <li><a href="mailto:kanijfatemacse@gmail.com" data-magnetic data-i18n="so.email">Email</a></li>
+        <li><a href="https://linkedin.com/in/kanijfatemaa" target="_blank" rel="noopener" data-magnetic>LinkedIn</a></li>
+        <li><a href="https://behance.net/kanijkoli" target="_blank" rel="noopener" data-magnetic>Behance</a></li>
+        <li><a href="Kanij Fatema - Resume.pdf" download data-magnetic data-i18n="so.cv">CV (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> <span data-i18n="foot.made">Kanij Fatema · Designed &amp; coded with care in Germany</span></p>
+    <p><a href="impressum.html">Impressum</a> · <a href="#top" data-to-top data-i18n="foot.top">Back to top ↑</a></p>
+  </footer>
+
+  <script src="js/main.js" defer></script></body>
+</html>
